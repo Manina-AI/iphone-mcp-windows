@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "manina": { "command": "cmd", "args": ["/c", "manina", "mcp"] }
+  }
+}
